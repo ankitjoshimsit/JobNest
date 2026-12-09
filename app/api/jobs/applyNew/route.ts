@@ -50,7 +50,7 @@ if (!job) {
 }
 
 const existingApplication = job.appliedBy.find(
-  (application) =>
+  (application:any) =>
     application.user.toString() === user._id.toString()
 );
 

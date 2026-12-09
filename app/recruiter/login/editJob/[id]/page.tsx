@@ -89,7 +89,13 @@ export default function CreateJobPage() {
     event: React.FormEvent<HTMLFormElement>
   ) => {
     event.preventDefault();
-    if (!recruiterId || isSubmitting) return;
+
+if (!email) {
+  alert("Recruiter email is missing");
+  return;
+}
+
+if (!recruiterId || isSubmitting) return;
 
     setIsSubmitting(true);
     try {

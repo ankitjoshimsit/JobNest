@@ -75,7 +75,7 @@ const jobs = await JobModel.find({
 
 const matchedJobs = jobs.map((job) => {
   const matchedApplication = job.appliedBy.find(
-    (application) =>
+    (application:any) =>
       application.user.toString() === userId.toString()
   );
 

@@ -3,6 +3,9 @@ import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 interface CurrentJobsState {
   lastBellPressedAt: string | null;
   jobsCountAtBellPressed: number;
+  userEmail: string | null;
+count: number;
+lastReloadAt: number | null;
 
   lastAutoRefreshAt: string | null;
   jobsCountAtAutoRefresh: number;
@@ -10,6 +13,9 @@ interface CurrentJobsState {
 }
 
 const initialState: CurrentJobsState = {
+  userEmail: null,
+count: 0,
+lastReloadAt: null,
   lastBellPressedAt: null,
   jobsCountAtBellPressed: 0,
 

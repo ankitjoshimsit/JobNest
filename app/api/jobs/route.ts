@@ -143,7 +143,7 @@ const jobsUpdated = jobs.map((job) => {
   // console.log("Applied By:", job.appliedBy);
 // console.log("Current User ID:", user1._id.toString());
 
-const isApplied = (job.appliedBy ?? []).some((application) => {
+const isApplied = (job.appliedBy ?? []).some((application:any) => {
   const appliedUserId =
     application.user?._id?.toString() ??
     application.user?.toString();
