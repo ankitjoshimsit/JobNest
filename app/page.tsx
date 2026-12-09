@@ -125,6 +125,10 @@ export default function Home() {
           <JobSearchBar />
         </section>
 
+        <section className="mt-8 flex flex-col gap-4 rounded-3xl border border-indigo-100 bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between">
+          <div><p className="text-xs font-bold uppercase tracking-widest text-indigo-700">New · Career Studio</p><h2 className="mt-2 text-2xl font-black">Is your resume ready for your next role?</h2><p className="mt-2 text-slate-600">Compare resume keywords against a job description privately and for free.</p></div>
+          <Link href="/career-studio" className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-indigo-700 px-5 py-3 font-semibold text-white">Open Career Studio <ArrowRight className="h-4 w-4" /></Link>
+        </section>
         <JobSearchResults />
 
            
